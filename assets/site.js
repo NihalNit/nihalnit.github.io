@@ -40,7 +40,7 @@
       '<div class="menu-panel" id="menu-panel" hidden><p class="menu-label">Our sites</p>';
     SITES.forEach(function (s) {
       var here = s.key === SITE;
-      html += '<a class="menu-site' + (here ? ' here' : '') + '" href="' + s.url + '"' + (here ? ' aria-current="true"' : '') + '><b>' + s.name + '</b><span>' + (here ? "You're here" : s.desc) + ' · ' + s.url.replace('https://', '') + '</span></a>';
+      html += '<a class="menu-site' + (here ? ' here' : '') + '" href="' + s.url + '"' + (here ? ' aria-current="true"' : ' target="_blank" rel="noopener"') + '><b>' + s.name + '</b><span>' + (here ? "You're here" : s.desc) + ' · ' + s.url.replace('https://', '') + '</span></a>';
     });
     if (PAGES.length) {
       html += '<p class="menu-label">Explore</p><div class="menu-pages">';
