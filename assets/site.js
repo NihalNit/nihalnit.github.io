@@ -6,7 +6,7 @@
     { name: 'NihalNit Foundation', desc: 'Giving back', url: 'https://nihalnit.org', key: 'org' }
   ];
   var PAGES = SITE === 'com' ? [
-    { name: 'Products', url: '/products', note: 'Launching soon' },
+    { name: 'Products', url: '/products', note: 'Aankdo is live' },
     { name: 'About', url: '/about', note: 'Revealing soon' },
     { name: 'Updates', url: '/updates', note: 'In progress' },
     { name: 'Careers', url: '/careers', note: 'Hiring soon' }
